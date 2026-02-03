@@ -1,0 +1,7 @@
+{
+  "prompt": "Create breathtaking HD wallpapers showcasing skies with various cloud formations, highlighting dramatic shapes, colors, and lighting",
+  "style": "landscape photography",
+  "resolution": "4K",
+  "colors": ["blue", "pink", "orange", "purple", "gray"],
+  "elements": ["clouds", "sun", "sunset", "sky", "horizon"]
+}
